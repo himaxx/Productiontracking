@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="public/ketan_logo.png" alt="Ketan Logo" width="280" />
+  <img src="public/Spark_logo.png" alt="Spark Logo" width="280" />
 </p>
 
-<h1 align="center">Ketan — Production Management System</h1>
+<h1 align="center">Spark — Production Management System</h1>
 
 <p align="center">
   <strong>End-to-end garment production tracking — from requirement to settlement.</strong>
@@ -27,11 +27,11 @@
 
 ---
 
-## 🎯 What is Ketan?
+## 🎯 What is Spark?
 
-**Ketan** (formerly PMS Pro) is a **cloud-based, mobile-first Progressive Web App** built for garment manufacturing businesses. It digitizes the entire production lifecycle — replacing paper registers, WhatsApp chaos, and disconnected Excel sheets with a single, real-time system.
+**Spark** (formerly PMS Pro) is a **cloud-based, mobile-first Progressive Web App** built for garment manufacturing businesses. It digitizes the entire production lifecycle — replacing paper registers, WhatsApp chaos, and disconnected Excel sheets with a single, real-time system.
 
-> *Ketan tells you **exactly** where every job is, who has it, and whether it's on time — at any moment, from any device.*
+> *Spark tells you **exactly** where every job is, who has it, and whether it's on time — at any moment, from any device.*
 
 <br/>
 
@@ -48,7 +48,7 @@
 
 **Result:** Lost jobs, delivery delays, disputes, and zero bottleneck visibility.
 
-**Ketan solves all of this.**
+**Spark solves all of this.**
 
 <br/>
 
@@ -274,7 +274,7 @@ graph TB
 ```
 pmspms/
 ├── public/
-│   ├── ketan_logo.png          # Brand logo
+│   ├── Spark_logo.png          # Brand logo
 │   ├── manifest.json           # PWA manifest
 │   └── _redirects              # Netlify SPA routing
 │
@@ -398,7 +398,7 @@ The app will be available at `http://localhost:5173`
 
 ## 🌐 Deployment
 
-Ketan is deployed on **Netlify** with the following configuration:
+Spark is deployed on **Netlify** with the following configuration:
 
 | Setting | Value |
 |:--------|:------|

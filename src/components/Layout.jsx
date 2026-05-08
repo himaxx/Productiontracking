@@ -42,9 +42,9 @@ export default function Layout() {
       {/* ── Header ─────────────────────────────────────────────────────── */}
       <header className="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 px-3 sm:px-4 py-2 sm:py-3 flex items-center justify-between shadow-[0_1px_8px_-2px_rgba(0,0,0,0.08)]">
         <img 
-          src="/ketan_logo.png" 
-          alt="Ketan Logo" 
-          className="h-7 sm:h-9 w-auto object-contain select-none"
+          src="/spark_logo.png" 
+          alt="Spark Logo" 
+          className="h-32 sm:h-40 w-auto object-contain select-none"
         />
 
         <div className="flex items-center gap-2 sm:gap-3">

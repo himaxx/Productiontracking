@@ -26,7 +26,7 @@ export default function SplashScreen({ onFinish }) {
         stage === 'exiting' ? 'opacity-0 scale-105 pointer-events-none' : 'opacity-100 scale-100'
       }`}
     >
-      {/* Background decoration - subtle gradients matching Ketan logo colors */}
+      {/* Background decoration - subtle gradients matching Spark logo colors */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
          <div className="absolute top-[-10%] left-[-10%] w-[60%] h-[60%] rounded-full bg-[#00AEEF]/10 blur-[100px]" />
          <div className="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-[#FA97B6]/10 blur-[120px]" />
@@ -39,13 +39,13 @@ export default function SplashScreen({ onFinish }) {
            className="animate-[slideUp_800ms_cubic-bezier(0.22,1,0.36,1)_both]"
         >
           <img
-            src="/ketan_logo.png"
-            alt="Ketan App Logo"
-            className="w-[280px] h-auto object-contain drop-shadow-[0_8px_24px_rgba(0,0,0,0.06)]"
+            src="/spark_logo.png"
+            alt="Spark App Logo"
+            className="w-[600px] max-w-[95vw] h-auto object-contain drop-shadow-[0_8px_24px_rgba(0,0,0,0.06)]"
           />
         </div>
 
-        {/* Bouncing dots - colors manually extracted from the Ketan logo */}
+        {/* Bouncing dots - colors manually extracted from the Spark logo */}
         <div className="mt-14 flex gap-2.5 animate-[fadeIn_600ms_ease-in-out_600ms_both]">
            <div className="w-2.5 h-2.5 rounded-full bg-[#00AEEF] animate-bounce shadow-sm" style={{ animationDelay: '0ms' }} />
            <div className="w-2.5 h-2.5 rounded-full bg-[#FA97B6] animate-bounce shadow-sm" style={{ animationDelay: '150ms' }} />

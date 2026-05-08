@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Ketan PMS — Production Management",
-  "short_name": "Ketan PMS",
+  "name": "Spark PMS — Production Management",
+  "short_name": "Spark PMS",
   "description": "Production Management System for tracking orders across all steps",
   "start_url": "/?source=pwa",
   "display": "standalone",
@@ -36,18 +36,18 @@
   ],
   "screenshots": [
     {
-      "src": "/ketan_logo.png",
+      "src": "/spark_logo.png",
       "sizes": "512x512",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Ketan PMS Dashboard"
+      "label": "Spark PMS Dashboard"
     },
     {
-      "src": "/ketan_logo.png",
+      "src": "/spark_logo.png",
       "sizes": "512x512",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Ketan PMS Mobile"
+      "label": "Spark PMS Mobile"
     }
   ]
 }

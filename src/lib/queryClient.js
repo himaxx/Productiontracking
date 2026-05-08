@@ -31,7 +31,7 @@ export const queryClient = new QueryClient({
 // Configure persistence to localStorage
 const persister = createSyncStoragePersister({
   storage: window.localStorage,
-  key: 'KETAN_PMS_OFFLINE_CACHE',
+  key: 'SPARK_PMS_OFFLINE_CACHE',
 });
 
 persistQueryClient({

@@ -1,4 +1,4 @@
-# Ketan (formerly PMS Pro) Data Architecture & Process Flow Document
+# Spark (formerly PMS Pro) Data Architecture & Process Flow Document
 
 **Author:** Staff Data Engineer / Lead Analyst
 **Subject:** Comprehensive Production Management System (PMS) Architecture, State Machines, Data Pipelines, and Temporal Logics.
@@ -7,7 +7,7 @@
 
 ## 1. Executive Summary
 
-The Ketan Production Management System is a robust state-machine-driven Next-Gen web application. It orchestrates garment production workflows from initial requirement gathering through cutting, job assignment, receiving (Jama), and final financial/quantity settlement. 
+The Spark Production Management System is a robust state-machine-driven Next-Gen web application. It orchestrates garment production workflows from initial requirement gathering through cutting, job assignment, receiving (Jama), and final financial/quantity settlement. 
 
 The architecture is built upon a **React (Vite) frontend**, backed by a **Supabase (PostgreSQL) operational database**, and features advanced **temporal calculation engines** for Service Level Agreement (SLA) tracking based on localized working hours.
 

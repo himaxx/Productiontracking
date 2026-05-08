@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ketan-pms-v1';
+const CACHE_NAME = 'spark-pms-v1';
 const OFFLINE_URL = '/offline.html';
 
 // Assets to pre-cache
@@ -6,7 +6,7 @@ const STATIC_ASSETS = [
   '/',
   '/index.html',
   OFFLINE_URL,
-  '/ketan_logo.png',
+  '/spark_logo.png',
 ];
 
 self.addEventListener('install', (event) => {

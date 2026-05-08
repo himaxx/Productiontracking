@@ -1914,9 +1914,9 @@ export default function AdminDashboard() {
         <div className="flex items-center justify-between max-w-4xl mx-auto">
           <div>
             <img 
-              src="/ketan_logo.png" 
-              alt="Ketan Logo" 
-              className="h-8 w-auto object-contain select-none mb-1 brightness-0 invert"
+              src="/spark_dark_logo.png" 
+              alt="Spark Logo" 
+              className="h-36 w-auto object-contain select-none mb-1"
             />
             <div className="flex items-center gap-2 mt-0.5">
               <span className="flex items-center gap-1 text-[10px] text-gray-600 font-medium">

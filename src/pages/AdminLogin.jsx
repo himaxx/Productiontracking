@@ -49,10 +49,12 @@ export default function AdminLogin() {
       <div className="relative w-full max-w-sm">
         {/* Logo + title */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-700 shadow-2xl shadow-violet-900/60 mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" className="w-8 h-8">
-              <path fillRule="evenodd" d="M12 1.5a5.25 5.25 0 00-5.25 5.25v3a3 3 0 00-3 3v6.75a3 3 0 003 3h10.5a3 3 0 003-3v-6.75a3 3 0 00-3-3v-3c0-2.9-2.35-5.25-5.25-5.25zm3.75 8.25v-3a3.75 3.75 0 10-7.5 0v3h7.5z" clipRule="evenodd" />
-            </svg>
+          <div className="inline-flex items-center justify-center w-56 h-56 rounded-[4rem] bg-gray-950/40 border border-white/10 backdrop-blur-xl shadow-2xl shadow-black/50 mb-4 p-8">
+            <img 
+              src="/spark_dark_logo.png" 
+              alt="Spark Logo" 
+              className="w-full h-full object-contain"
+            />
           </div>
           <h1 className="text-2xl font-black text-white tracking-tight">Admin Portal</h1>
           <p className="text-sm text-gray-500 font-medium mt-1">PMS Pro — Restricted Access</p>
